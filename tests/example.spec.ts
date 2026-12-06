@@ -17,3 +17,4 @@ test('get started link', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
 });
 console.log('Hello World');
+console.log('Hello World');
